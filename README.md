@@ -8,7 +8,7 @@ Papers is a project created as a documentation for authentication with Laravel.
 - Composer >= 2.9.8
 - SQLite 3
 - Node.js >= 24.x
-- pnpm >= 11.x
+- pnpm >= 12.x
 - [Mailpit](https://github.com/axllent/mailpit)
 
 ## Install on local
